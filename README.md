@@ -1,7 +1,5 @@
 # 최용원 | Software Engineer
 
-Next.js, React, React Native, NestJS, PostgreSQL 및 AWS/GCP 기반 웹·앱·인프라 개발을 담당합니다.
-
 [![Tistory Blog](https://img.shields.io/badge/Blog-yongkie.tistory.com-FF5722?style=flat-square&logo=tistory&logoColor=white)](https://yongkie.tistory.com/)
 [![Gmail](https://img.shields.io/badge/Email-cywin0821@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:cywin0821@gmail.com)
 
@@ -10,7 +8,7 @@ Next.js, React, React Native, NestJS, PostgreSQL 및 AWS/GCP 기반 웹·앱·�
 ### 💼 Experience
 
 * **(주) 나두모두** | 개발팀 사원 (Software Engineer) *(2025.08 ~ 재직 중)*
-  * 웹·하이브리드 앱(Next.js, NestJS, React Native) 개발 및 AWS/GCP 인프라 운영
+  * 웹·하이브리드 앱 개발 및 AWS/GCP 클라우드 인프라 운영
 
 ---
 
